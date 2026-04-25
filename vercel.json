@@ -1,0 +1,12 @@
+{
+    "version": 2,
+    "name": "aluminautic-py",
+    "cleanUrls": true,
+    "framework": null,
+    "rewrites": [
+        {
+            "source": "/(.*)",
+            "destination": "/$1"
+        }
+    ]
+}
